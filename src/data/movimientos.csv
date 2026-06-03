@@ -1,0 +1,26 @@
+concepto,monto,dia,mes,ano,greso
+Primera transferencia soles,500.0,22,4,2025,true
+Segunda transferencia soles,500.0,20,5,2025,true
+Tercera transferencia soles,500.0,5,7,2025,true
+Cuarta transferencia soles,500.0,12,7,2025,true
+Pago 3 meses de seguro potestativo,396.0,22,12,2025,false
+Propina navidad,1000.0,23,12,2025,false
+Pago transferencia piscina Enero 26,350.0,2,1,2026,false
+Pago transferencia piscina Febrero 26,350.0,1,2,2026,false
+Compra órgano Sophia,210.0,2,3,2026,false
+Compra cargador Samsung,45.0,2,3,2026,false
+Quinta transferencia soles,350.0,15,3,2026,true
+Pago Da por compra,447.0,15,3,2026,true
+Compra helados tottus,16.5,19,3,2026,false
+Pago seguro potestativo Marzo,132.0,19,3,2026,false
+Pan McGrill,13.5,29,3,2026,false
+Transferencia de platanitos crocs,95.0,31,3,2026,true
+Varias compras Tottus,101.3,2,4,2026,false
+Batería duracell 9v,15.9,2,4,2026,false
+Probador de red,25.0,16,4,2026,false
+Batería 9v para tester,16.0,16,4,2026,false
+Pantalón corduroy marrón,109.0,17,4,2026,false
+Cargador para Samsung Emerson,30.0,26,4,2026,false
+Pago por constancia de estudios para Essalud,25.0,26,4,2026,false
+Seguro potestativo abril,132.0,20,4,2026,false
+Pago seguro potestativo Mayo,132.0,22,5,2026,false
